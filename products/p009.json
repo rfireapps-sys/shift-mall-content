@@ -4,5 +4,6 @@
   "category": "ファッション",
   "price": 42000,
   "emoji": "🧥",
+  "imageUrl": "assets/products/p009.png",
   "hidden": true
 }

@@ -4,6 +4,7 @@
   "category": "家電",
   "price": 128000,
   "emoji": "📱",
+  "imageUrl": "assets/products/p005.png",
   "badge": "人気",
   "soldCount": 342,
   "hidden": true

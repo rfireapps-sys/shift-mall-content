@@ -4,5 +4,6 @@
   "category": "家電",
   "price": 45000,
   "emoji": "🤖",
+  "imageUrl": "assets/products/p003.png",
   "hidden": true
 }
