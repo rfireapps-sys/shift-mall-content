@@ -16,21 +16,24 @@
       "name": "4K対応モニター 27インチ",
       "category": "家電",
       "price": 34800,
-      "emoji": "🖥️"
+      "emoji": "🖥️",
+      "imageUrl": "assets/products/p002.png"
     },
     {
       "id": "p003",
       "name": "ロボット掃除機",
       "category": "家電",
       "price": 45000,
-      "emoji": "🤖"
+      "emoji": "🤖",
+      "imageUrl": "assets/products/p003.png"
     },
     {
       "id": "p004",
       "name": "空気清浄機",
       "category": "家電",
       "price": 18500,
-      "emoji": "🌬️"
+      "emoji": "🌬️",
+      "imageUrl": "assets/products/p004.png"
     },
     {
       "id": "p005",
@@ -38,6 +41,7 @@
       "category": "家電",
       "price": 128000,
       "emoji": "📱",
+      "imageUrl": "assets/products/p005.png",
       "badge": "人気",
       "soldCount": 342
     },
@@ -46,7 +50,8 @@
       "name": "本革レザーバッグ",
       "category": "ファッション",
       "price": 22000,
-      "emoji": "👜"
+      "emoji": "👜",
+      "imageUrl": "assets/products/p006.png"
     },
     {
       "id": "p007",
@@ -54,6 +59,7 @@
       "category": "ファッション",
       "price": 14800,
       "emoji": "👟",
+      "imageUrl": "assets/products/p007.png",
       "badge": "NEW"
     },
     {
@@ -61,35 +67,40 @@
       "name": "腕時計",
       "category": "ファッション",
       "price": 38000,
-      "emoji": "⌚"
+      "emoji": "⌚",
+      "imageUrl": "assets/products/p008.png"
     },
     {
       "id": "p009",
       "name": "カシミヤコート",
       "category": "ファッション",
       "price": 42000,
-      "emoji": "🧥"
+      "emoji": "🧥",
+      "imageUrl": "assets/products/p009.png"
     },
     {
       "id": "p010",
       "name": "サングラス",
       "category": "ファッション",
       "price": 9800,
-      "emoji": "🕶️"
+      "emoji": "🕶️",
+      "imageUrl": "assets/products/p010.png"
     },
     {
       "id": "p011",
       "name": "高級和牛セット",
       "category": "食品・グルメ",
       "price": 15000,
-      "emoji": "🥩"
+      "emoji": "🥩",
+      "imageUrl": "assets/products/p011.png"
     },
     {
       "id": "p012",
       "name": "特選フルーツ詰め合わせ",
       "category": "食品・グルメ",
       "price": 6800,
-      "emoji": "🍇"
+      "emoji": "🍇",
+      "imageUrl": "assets/products/p012.png"
     },
     {
       "id": "p013",
@@ -97,6 +108,7 @@
       "category": "食品・グルメ",
       "price": 3200,
       "emoji": "☕",
+      "imageUrl": "assets/products/p013.png",
       "soldCount": 89
     },
     {
@@ -104,21 +116,24 @@
       "name": "クラフトビール飲み比べ",
       "category": "食品・グルメ",
       "price": 4500,
-      "emoji": "🍺"
+      "emoji": "🍺",
+      "imageUrl": "assets/products/p014.png"
     },
     {
       "id": "p015",
       "name": "ゲーミングチェア",
       "category": "ホビー",
       "price": 32000,
-      "emoji": "🪑"
+      "emoji": "🪑",
+      "imageUrl": "assets/products/p015.png"
     },
     {
       "id": "p016",
       "name": "デジタル一眼カメラ",
       "category": "ホビー",
       "price": 89000,
-      "emoji": "📷"
+      "emoji": "📷",
+      "imageUrl": "assets/products/p016.png"
     },
     {
       "id": "p017",
@@ -126,6 +141,7 @@
       "category": "ホビー",
       "price": 24800,
       "emoji": "⛺",
+      "imageUrl": "assets/products/p017.png",
       "originalPrice": 29800,
       "badge": "SALE"
     },
@@ -134,28 +150,131 @@
       "name": "アクリル絵の具フルセット",
       "category": "ホビー",
       "price": 5400,
-      "emoji": "🎨"
+      "emoji": "🎨",
+      "imageUrl": "assets/products/p018.png"
     },
     {
       "id": "p019",
       "name": "高機能マットレス",
       "category": "生活雑貨",
       "price": 58000,
-      "emoji": "🛏️"
+      "emoji": "🛏️",
+      "imageUrl": "assets/products/p019.png"
     },
     {
       "id": "p020",
       "name": "アロマディフューザー",
       "category": "生活雑貨",
       "price": 4800,
-      "emoji": "🕯️"
+      "emoji": "🕯️",
+      "imageUrl": "assets/products/p020.png"
     },
     {
       "id": "p021",
       "name": "観葉植物(モンステラ)",
       "category": "生活雑貨",
       "price": 3800,
-      "emoji": "🪴"
+      "emoji": "🪴",
+      "imageUrl": "assets/products/p021.png"
+    },
+    {
+      "id": "p022",
+      "name": "ReFa ビューテック ドライヤー スマート ダブル",
+      "category": "家電",
+      "price": 35000,
+      "emoji": "💇",
+      "externalUrl": "https://item.rakuten.co.jp/endless02/4974011803829/",
+      "hidden": true
+    },
+    {
+      "id": "p023",
+      "name": "Panasonic 光美顔器 フォト ブライトショット EH-SL85",
+      "category": "家電",
+      "price": 62000,
+      "emoji": "✨",
+      "externalUrl": "https://item.rakuten.co.jp/endless02/4549980652923/",
+      "hidden": true
+    },
+    {
+      "id": "p024",
+      "name": "シナモロール ぬいぐるみ 2L(約40cm)",
+      "category": "ホビー",
+      "price": 13000,
+      "emoji": "🧸",
+      "externalUrl": "https://item.rakuten.co.jp/connectgate/nst4550337230305/",
+      "hidden": true
+    },
+    {
+      "id": "p025",
+      "name": "うさぎのぬいぐるみ 60cm",
+      "category": "ホビー",
+      "price": 5000,
+      "emoji": "🐰",
+      "externalUrl": "https://item.rakuten.co.jp/backyard-1/pk12317/",
+      "hidden": true
+    },
+    {
+      "id": "p026",
+      "name": "Brown. キセログラフィカ ポット(フェイクグリーン)",
+      "category": "生活雑貨",
+      "price": 6000,
+      "emoji": "🪴",
+      "externalUrl": "https://item.rakuten.co.jp/i-love-baby/bm-29266/",
+      "hidden": true
+    },
+    {
+      "id": "p027",
+      "name": "SONY BRAVIA 5 K-65XR53(65インチ)",
+      "category": "家電",
+      "price": 271000,
+      "emoji": "📺",
+      "externalUrl": "https://item.rakuten.co.jp/pc-bomber-shop/252220012590400/",
+      "hidden": true
+    },
+    {
+      "id": "p028",
+      "name": "SONY WH-1000XM6 サンドストーン",
+      "category": "家電",
+      "price": 58000,
+      "emoji": "🎧",
+      "externalUrl": "https://item.rakuten.co.jp/pc-bomber-shop/252220012522500/",
+      "hidden": true
+    },
+    {
+      "id": "p029",
+      "name": "simplus フードドライヤー SP-FD01",
+      "category": "家電",
+      "price": 7000,
+      "emoji": "🍓",
+      "externalUrl": "https://item.rakuten.co.jp/rcmdse/eb-rm33a/",
+      "hidden": true
+    },
+    {
+      "id": "p030",
+      "name": "日清 カップヌードル 20食入りケース",
+      "category": "食品・グルメ",
+      "price": 5000,
+      "emoji": "🍜",
+      "externalUrl": "https://item.rakuten.co.jp/rakuten24/4902105212103/",
+      "hidden": true
+    },
+    {
+      "id": "p031",
+      "name": "サトウのごはん 銀シャリ 80食",
+      "category": "食品・グルメ",
+      "price": 17000,
+      "emoji": "🍚",
+      "externalUrl": "https://item.rakuten.co.jp/likaman/950871-16/",
+      "hidden": true
+    },
+    {
+      "id": "p032",
+      "name": "A DAY IN THE LIFE 裏起毛ロゴスウェット",
+      "category": "ファッション",
+      "price": 5000,
+      "emoji": "👕",
+      "externalUrl": "https://item.rakuten.co.jp/unitedarrowsltdoutlet/qk6522/",
+      "hidden": true
     }
   ]
 }

@@ -3,5 +3,6 @@
   "name": "デジタル一眼カメラ",
   "category": "ホビー",
   "price": 89000,
-  "emoji": "📷"
+  "emoji": "📷",
+  "imageUrl": "assets/products/p016.png"
 }
