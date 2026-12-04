@@ -11,7 +11,7 @@ import math
 import re
 import sys
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 ALLOWED_KEYS = {
@@ -44,10 +44,22 @@ def load_allowed_hosts(path):
 
 
 def host_allowed(url, allowed_hosts):
-    """https のURLの行き先が allowed_hosts のどれかに当たるか。"""
-    parts = urlsplit(url)
+    """https のURLの行き先が allowed_hosts のどれかに当たるか。
+
+    読む側(このスクリプト・アプリ・ブラウザ)で行き先の解釈が分かれる書き方は、通さない:
+    空白と制御文字、`\\`、ホストの前の `@`、パスの `.` `..`(`%2e` のように書いたものも含む)。
+    """
+    if any(c <= " " or c == "\x7f" for c in url) or "\\" in url:
+        return False
+    try:
+        parts = urlsplit(url)
+    except ValueError:
+        return False
     host = (parts.hostname or "").lower()
-    if not host:
+    if not re.fullmatch(r"[a-z0-9.-]+", host) or "@" in parts.netloc:
+        return False
+    path = unquote(parts.path)
+    if "\\" in path or any(seg in (".", "..") for seg in path.split("/")):
         return False
     for entry in allowed_hosts:
         if "/" in entry:

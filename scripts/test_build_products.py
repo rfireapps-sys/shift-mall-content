@@ -105,6 +105,25 @@ class AllowedHostsTest(unittest.TestCase):
         self.assertIn("shift-mall.com", hosts)
 
 
+class ConfusingUrlTest(unittest.TestCase):
+    HOSTS = ["shift-mall.com", "raw.githubusercontent.com/rfireapps-sys/shift-mall-content/"]
+
+    def test_rejected(self):
+        base = "https://raw.githubusercontent.com/rfireapps-sys/shift-mall-content/"
+        for url in ("https://evil.example\\@shift-mall.com/", "https://user@shift-mall.com/",
+                    "https://shift-mall.com/a b", "https://shift-mall.com/a\tb", "https://[shift-mall.com/",
+                    "https://evil.example%2f.shift-mall.com/", base + "../../other/x.png",
+                    base + "%2e%2e/%2E%2E/other/x.png", base + "..%2f..%2fother/x.png",
+                    base + "%5c..%5cother/x.png", base + "./x.png"):
+            self.assertFalse(bp.host_allowed(url, self.HOSTS), url)
+
+    def test_ordinary_urls_still_pass(self):
+        for url in ("https://shift-mall.com/a..b/c.d?q=../x#..", "https://shift-mall.com:443/@name",
+                    "https://shift-mall.com/%E3%81%82",
+                    "https://raw.githubusercontent.com/rfireapps-sys/shift-mall-content/main/images/a.png"):
+            self.assertTrue(bp.host_allowed(url, self.HOSTS), url)
+
+
 class LoadTest(unittest.TestCase):
     def write(self, d, name, text):
         (Path(d) / name).write_text(text, encoding="utf-8")
