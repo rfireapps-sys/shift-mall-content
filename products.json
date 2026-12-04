@@ -9,8 +9,7 @@
       "originalPrice": 15800,
       "imageUrl": "assets/products/p001.png",
       "badge": "SALE",
-      "soldCount": 128,
-      "hidden": true
+      "soldCount": 128
     },
     {
       "id": "p002",
@@ -18,7 +17,7 @@
       "category": "家電",
       "price": 34800,
       "emoji": "🖥️",
-      "hidden": true
+      "imageUrl": "assets/products/p002.png"
     },
     {
       "id": "p003",
@@ -26,7 +25,7 @@
       "category": "家電",
       "price": 45000,
       "emoji": "🤖",
-      "hidden": true
+      "imageUrl": "assets/products/p003.png"
     },
     {
       "id": "p004",
@@ -34,7 +33,7 @@
       "category": "家電",
       "price": 18500,
       "emoji": "🌬️",
-      "hidden": true
+      "imageUrl": "assets/products/p004.png"
     },
     {
       "id": "p005",
@@ -42,9 +41,9 @@
       "category": "家電",
       "price": 128000,
       "emoji": "📱",
+      "imageUrl": "assets/products/p005.png",
       "badge": "人気",
-      "soldCount": 342,
-      "hidden": true
+      "soldCount": 342
     },
     {
       "id": "p006",
@@ -52,7 +51,7 @@
       "category": "ファッション",
       "price": 22000,
       "emoji": "👜",
-      "hidden": true
+      "imageUrl": "assets/products/p006.png"
     },
     {
       "id": "p007",
@@ -60,8 +59,8 @@
       "category": "ファッション",
       "price": 14800,
       "emoji": "👟",
-      "badge": "NEW",
-      "hidden": true
+      "imageUrl": "assets/products/p007.png",
+      "badge": "NEW"
     },
     {
       "id": "p008",
@@ -69,7 +68,7 @@
       "category": "ファッション",
       "price": 38000,
       "emoji": "⌚",
-      "hidden": true
+      "imageUrl": "assets/products/p008.png"
     },
     {
       "id": "p009",
@@ -77,7 +76,7 @@
       "category": "ファッション",
       "price": 42000,
       "emoji": "🧥",
-      "hidden": true
+      "imageUrl": "assets/products/p009.png"
     },
     {
       "id": "p010",
@@ -85,7 +84,7 @@
       "category": "ファッション",
       "price": 9800,
       "emoji": "🕶️",
-      "hidden": true
+      "imageUrl": "assets/products/p010.png"
     },
     {
       "id": "p011",
@@ -93,7 +92,7 @@
       "category": "食品・グルメ",
       "price": 15000,
       "emoji": "🥩",
-      "hidden": true
+      "imageUrl": "assets/products/p011.png"
     },
     {
       "id": "p012",
@@ -101,7 +100,7 @@
       "category": "食品・グルメ",
       "price": 6800,
       "emoji": "🍇",
-      "hidden": true
+      "imageUrl": "assets/products/p012.png"
     },
     {
       "id": "p013",
@@ -109,8 +108,8 @@
       "category": "食品・グルメ",
       "price": 3200,
       "emoji": "☕",
-      "soldCount": 89,
-      "hidden": true
+      "imageUrl": "assets/products/p013.png",
+      "soldCount": 89
     },
     {
       "id": "p014",
@@ -118,7 +117,7 @@
       "category": "食品・グルメ",
       "price": 4500,
       "emoji": "🍺",
-      "hidden": true
+      "imageUrl": "assets/products/p014.png"
     },
     {
       "id": "p015",
@@ -126,7 +125,7 @@
       "category": "ホビー",
       "price": 32000,
       "emoji": "🪑",
-      "hidden": true
+      "imageUrl": "assets/products/p015.png"
     },
     {
       "id": "p016",
@@ -134,7 +133,7 @@
       "category": "ホビー",
       "price": 89000,
       "emoji": "📷",
-      "hidden": true
+      "imageUrl": "assets/products/p016.png"
     },
     {
       "id": "p017",
@@ -142,9 +141,9 @@
       "category": "ホビー",
       "price": 24800,
       "emoji": "⛺",
+      "imageUrl": "assets/products/p017.png",
       "originalPrice": 29800,
-      "badge": "SALE",
-      "hidden": true
+      "badge": "SALE"
     },
     {
       "id": "p018",
@@ -152,7 +151,7 @@
       "category": "ホビー",
       "price": 5400,
       "emoji": "🎨",
-      "hidden": true
+      "imageUrl": "assets/products/p018.png"
     },
     {
       "id": "p019",
@@ -160,7 +159,7 @@
       "category": "生活雑貨",
       "price": 58000,
       "emoji": "🛏️",
-      "hidden": true
+      "imageUrl": "assets/products/p019.png"
     },
     {
       "id": "p020",
@@ -168,7 +167,7 @@
       "category": "生活雑貨",
       "price": 4800,
       "emoji": "🕯️",
-      "hidden": true
+      "imageUrl": "assets/products/p020.png"
     },
     {
       "id": "p021",
@@ -176,7 +175,7 @@
       "category": "生活雑貨",
       "price": 3800,
       "emoji": "🪴",
-      "hidden": true
+      "imageUrl": "assets/products/p021.png"
     },
     {
       "id": "p022",
@@ -184,7 +183,8 @@
       "category": "家電",
       "price": 35000,
       "emoji": "💇",
-      "externalUrl": "https://item.rakuten.co.jp/endless02/4974011803829/"
+      "externalUrl": "https://item.rakuten.co.jp/endless02/4974011803829/",
+      "hidden": true
     },
     {
       "id": "p023",
@@ -192,7 +192,8 @@
       "category": "家電",
       "price": 62000,
       "emoji": "✨",
-      "externalUrl": "https://item.rakuten.co.jp/endless02/4549980652923/"
+      "externalUrl": "https://item.rakuten.co.jp/endless02/4549980652923/",
+      "hidden": true
     },
     {
       "id": "p024",
@@ -200,7 +201,8 @@
       "category": "ホビー",
       "price": 13000,
       "emoji": "🧸",
-      "externalUrl": "https://item.rakuten.co.jp/connectgate/nst4550337230305/"
+      "externalUrl": "https://item.rakuten.co.jp/connectgate/nst4550337230305/",
+      "hidden": true
     },
     {
       "id": "p025",
@@ -208,7 +210,8 @@
       "category": "ホビー",
       "price": 5000,
       "emoji": "🐰",
-      "externalUrl": "https://item.rakuten.co.jp/backyard-1/pk12317/"
+      "externalUrl": "https://item.rakuten.co.jp/backyard-1/pk12317/",
+      "hidden": true
     },
     {
       "id": "p026",
@@ -216,7 +219,8 @@
       "category": "生活雑貨",
       "price": 6000,
       "emoji": "🪴",
-      "externalUrl": "https://item.rakuten.co.jp/i-love-baby/bm-29266/"
+      "externalUrl": "https://item.rakuten.co.jp/i-love-baby/bm-29266/",
+      "hidden": true
     },
     {
       "id": "p027",
@@ -224,7 +228,8 @@
       "category": "家電",
       "price": 271000,
       "emoji": "📺",
-      "externalUrl": "https://item.rakuten.co.jp/pc-bomber-shop/252220012590400/"
+      "externalUrl": "https://item.rakuten.co.jp/pc-bomber-shop/252220012590400/",
+      "hidden": true
     },
     {
       "id": "p028",
@@ -232,7 +237,8 @@
       "category": "家電",
       "price": 58000,
       "emoji": "🎧",
-      "externalUrl": "https://item.rakuten.co.jp/pc-bomber-shop/252220012522500/"
+      "externalUrl": "https://item.rakuten.co.jp/pc-bomber-shop/252220012522500/",
+      "hidden": true
     },
     {
       "id": "p029",
@@ -240,7 +246,8 @@
       "category": "家電",
       "price": 7000,
       "emoji": "🍓",
-      "externalUrl": "https://item.rakuten.co.jp/rcmdse/eb-rm33a/"
+      "externalUrl": "https://item.rakuten.co.jp/rcmdse/eb-rm33a/",
+      "hidden": true
     },
     {
       "id": "p030",
@@ -248,7 +255,8 @@
       "category": "食品・グルメ",
       "price": 5000,
       "emoji": "🍜",
-      "externalUrl": "https://item.rakuten.co.jp/rakuten24/4902105212103/"
+      "externalUrl": "https://item.rakuten.co.jp/rakuten24/4902105212103/",
+      "hidden": true
     },
     {
       "id": "p031",
@@ -256,7 +264,8 @@
       "category": "食品・グルメ",
       "price": 17000,
       "emoji": "🍚",
-      "externalUrl": "https://item.rakuten.co.jp/likaman/950871-16/"
+      "externalUrl": "https://item.rakuten.co.jp/likaman/950871-16/",
+      "hidden": true
     },
     {
       "id": "p032",
@@ -264,7 +273,8 @@
       "category": "ファッション",
       "price": 5000,
       "emoji": "👕",
-      "externalUrl": "https://item.rakuten.co.jp/unitedarrowsltdoutlet/qk6522/"
+      "externalUrl": "https://item.rakuten.co.jp/unitedarrowsltdoutlet/qk6522/",
+      "hidden": true
     }
   ]
 }
