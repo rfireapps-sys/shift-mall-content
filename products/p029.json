@@ -4,5 +4,6 @@
   "category": "家電",
   "price": 7000,
   "emoji": "🍓",
-  "externalUrl": "https://item.rakuten.co.jp/rcmdse/eb-rm33a/"
+  "externalUrl": "https://item.rakuten.co.jp/rcmdse/eb-rm33a/",
+  "hidden": true
 }
